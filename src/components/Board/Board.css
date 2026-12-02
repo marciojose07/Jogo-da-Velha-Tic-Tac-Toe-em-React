@@ -1,0 +1,50 @@
+.board-container {
+    background: #010000;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.status {
+    margin-bottom: 1.25rem;
+    padding: 0.6rem 1rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+    background: #f3f4f6;
+    border-radius: 10px;
+}
+
+.status-fim {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    grid-template-rows: repeat(3, 90px);
+    gap: 8px;
+    justify-content: center;
+}
+
+.novo-jogo {
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    background: #000000;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.novo-jogo:hover {
+    background: #cc0000;
+}
+
+.novo-jogo:active {
+    transform: scale(0.96);
+}
